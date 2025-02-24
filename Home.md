@@ -1,1 +1,1 @@
-Welcome to the test_repo wiki!
+![Bomberman Cover](/Cosas/BombermanCover.jpg)
