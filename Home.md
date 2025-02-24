@@ -1,1 +1,29 @@
-![Bomberman Cover](/Cosas/BombermanCover.jpg)
+# Project 1: Bomberman
+![BombermanCover](https://github.com/user-attachments/assets/f5a7fb9f-20e9-46f6-8fd1-d9ced5984d12)
+
+*Bomberman Cover*
+
+## Game Description
+
+
+## Team Members
+Andrea Velez
+
+- placeholder
+- [veawenn](https://github.com/veawenn)
+
+Daniel Castillero
+
+- placeholder
+- [hola](https://github.com/veawenn)
+
+Pol Cuenca
+
+- placeholder
+- [Lexpanpo](https://github.com/Lexpanpo)
+
+## Index
+
+
+
+
