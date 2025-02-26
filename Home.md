@@ -25,11 +25,11 @@ Pol Cuenca
 
 ## Index
 
-- [Art](https://github.com/Lexpanpo/test_repo/wiki/Art)
-- [Audio](https://github.com/Lexpanpo/test_repo/wiki/Audio)
-- [Design](https://github.com/Lexpanpo/test_repo/wiki/Design)
-- [General Analysis](https://github.com/Lexpanpo/test_repo/wiki/General-Analysis)
-- [UI](https://github.com/Lexpanpo/test_repo/wiki/UI)
+- [Art](https://github.com/veawenn/Proyecto-I/wiki/Art)
+- [Audio](https://github.com/veawenn/Proyecto-I/wiki/Audio)
+- [Design](https://github.com/veawenn/Proyecto-I/wiki/Design)
+- [General Analysis](https://github.com/veawenn/Proyecto-I/wiki/General-Analysis)
+- [UI](https://github.com/veawenn/Proyecto-I/wiki/UI)
 
 
 
